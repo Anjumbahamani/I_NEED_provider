@@ -18,7 +18,7 @@ class _MainNavigationState extends State<MainNavigation> {
   final pages = const [
     HomeScreen(),
     JobsScreen(),
-    EarningScreen(),
+    EarningsScreen(),
     MessagesScreen(),
     ProfileScreen(),
   ];
